@@ -1,3 +1,3 @@
 Welcome to the SideScrollGame wiki!
 
-インスペクターの設定について
+主にインスペクターの設定について
