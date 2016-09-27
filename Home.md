@@ -1,3 +1,4 @@
 Welcome to the SideScrollGame wiki!
 
-主にインスペクターの設定について
+●インスペクターの設定について
+■Unity覚書き
